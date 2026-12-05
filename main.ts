@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "My manager called a 15-minute meeting about why our meetings run long, then extended it to an hour.";
+  "The office printer jammed on my resignation letter and printed 400 copies, and by noon three of my coworkers had signed it as a petition.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
